@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.6](https://github.com/JoshuaKGoldberg/release-it-action/compare/v0.6.5...v0.6.6) (2026-12-09)
+
+### Bug Fixes
+
+- **deps:** update dependency @octokit/types to v19 ([#1138](https://github.com/JoshuaKGoldberg/release-it-action/issues/1138)) ([676d1f7](https://github.com/JoshuaKGoldberg/release-it-action/commit/676d1f7c53729ea6332d823cfc566f336e68095b)), closes [#8203](https://github.com/JoshuaKGoldberg/release-it-action/issues/8203)
+
 ## [0.6.5](https://github.com/JoshuaKGoldberg/release-it-action/compare/v0.6.4...v0.6.5) (2026-11-24)
 
 ### Bug Fixes
