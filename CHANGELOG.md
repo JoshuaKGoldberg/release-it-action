@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.7](https://github.com/JoshuaKGoldberg/release-it-action/compare/v0.6.6...v0.6.7) (2026-12-22)
+
+### Bug Fixes
+
+- **deps:** update dependency should-semantic-release to ^0.4.0 ([#1161](https://github.com/JoshuaKGoldberg/release-it-action/issues/1161)) ([4cff888](https://github.com/JoshuaKGoldberg/release-it-action/commit/4cff8881bde913e3ab62b6eef9572eca76aefdc9))
+
 ## [0.6.6](https://github.com/JoshuaKGoldberg/release-it-action/compare/v0.6.5...v0.6.6) (2026-12-09)
 
 ### Bug Fixes
