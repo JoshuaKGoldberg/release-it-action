@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.8](https://github.com/JoshuaKGoldberg/release-it-action/compare/v0.6.7...v0.6.8) (2026-12-24)
+
+### Bug Fixes
+
+- move @octokit/types to devDependencies ([#1157](https://github.com/JoshuaKGoldberg/release-it-action/issues/1157)) ([396b765](https://github.com/JoshuaKGoldberg/release-it-action/commit/396b76587d6de75a8c7da91a11aff55ebe9cae1f)), closes [#1156](https://github.com/JoshuaKGoldberg/release-it-action/issues/1156), references [JoshuaKGoldberg/create-typescript-app#2896](https://github.com/JoshuaKGoldberg/create-typescript-app/issues/2896)
+
 ## [0.6.7](https://github.com/JoshuaKGoldberg/release-it-action/compare/v0.6.6...v0.6.7) (2026-12-22)
 
 ### Bug Fixes
