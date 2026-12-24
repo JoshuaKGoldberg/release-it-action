@@ -27,7 +27,7 @@
 		"format": "prettier .",
 		"lint": "eslint . --max-warnings 0",
 		"lint:knip": "knip",
-		"lint:knip:production": "knip --production",
+		"lint:knip:strict": "knip --strict",
 		"lint:spelling": "cspell \"**\" \".github/**/*\"",
 		"prepare": "husky",
 		"prepublishOnly": "rm -rf lib && pnpm build",
@@ -37,7 +37,6 @@
 	"dependencies": {
 		"@actions/core": "^3.0.0",
 		"@actions/github": "^9.0.0",
-		"@octokit/types": "^19.0.0",
 		"execa": "^10.0.0",
 		"shlex": "^3.0.0",
 		"should-semantic-release": "^0.4.0"
@@ -46,6 +45,7 @@
 		"@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
 		"@eslint/js": "10.0.1",
 		"@eslint/markdown": "9.1.0",
+		"@octokit/types": "19.0.0",
 		"@release-it/conventional-changelog": "12.0.2",
 		"@types/node": "26.6.5",
 		"@vercel/ncc": "0.45.0",
