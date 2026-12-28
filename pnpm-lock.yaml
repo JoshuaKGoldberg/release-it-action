@@ -198,8 +198,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.1
       should-semantic-release:
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.5.0
+        version: 0.5.1
     devDependencies:
       '@eslint-community/eslint-plugin-eslint-comments':
         specifier: 4.8.1
@@ -1454,10 +1454,6 @@ packages:
     resolution: {integrity: sha512-/EOmFBekV9tGee8gac/k+5Ox3twkypNqh5TfxA9vTkmcJkjm6f1xqrlstDNOrEhTvnYyVtU6Du2ZhY/IV1+9GA==}
     engines: {node: '>=22'}
 
-  '@simple-libs/stream-utils@1.2.0':
-    resolution: {integrity: sha512-KxXvfapcixpz6rVEB6HPjOUZT22yN6v0vI0urQSk1L8MlEWPDFCZkhw2xmkyoTGYeFw7tWTZd7e3lVzRZRN/EA==}
-    engines: {node: '>=18'}
-
   '@simple-libs/stream-utils@2.0.1':
     resolution: {integrity: sha512-9UmAXNphfTtCuaecuE3TSfLxRL2v5Tc2N9DrAtGP0Zr/y6z3m3F/LytrO+8OvuxgV+W0vMrp2y7cOQEHmJAq3g==}
     engines: {node: '>=22'}
@@ -1920,11 +1916,6 @@ packages:
   conventional-commits-filter@6.0.1:
     resolution: {integrity: sha512-cs+LadpH7Kpw0M3k8wurk+sOVVDAENA0iK4OBOrkL94j5lEVYRJ4j3zd2bhY9qgzyrPqthdcYT3axzRN7AliMg==}
     engines: {node: '>=22'}
-
-  conventional-commits-parser@6.4.0:
-    resolution: {integrity: sha512-tvRg7FIBNlyPzjdG8wWRlPHQJJHI7DylhtRGeU9Lq+JuoPh5BKpPRX83ZdLrvXuOSu5Eo/e7SzOQhU4Hd2Miuw==}
-    engines: {node: '>=18'}
-    hasBin: true
 
   conventional-commits-parser@7.1.6:
     resolution: {integrity: sha512-24xPCpLfsfrvxODfeEQAWy075a3+3hmi2ROWTk8yTS9vM61gI2xhjDJzWAf/gfMG1dp+s9YipCbKAewD+QjBVA==}
@@ -2916,10 +2907,6 @@ packages:
   mdurl@2.1.0:
     resolution: {integrity: sha512-1+HBaOx0zi/dQWht8rNv9MYf9qqpqL/kxI0hXImU6Y547zM6Sni8BQibt7ifgMcYtQg41ao3Ivd6cnSM86inpg==}
 
-  meow@13.2.0:
-    resolution: {integrity: sha512-pxQJQzB6djGPXh08dacEloMFopsOqGVRKFPYvPOt9XDZ1HasbgDZA74CJGreSU4G3Ak7EFJGoiH2auq+yXISgA==}
-    engines: {node: '>=18'}
-
   meow@14.1.0:
     resolution: {integrity: sha512-EDYo6VlmtnumlcBCbh1gLJ//9jvM/ndXHfVXIFrZVr6fGcwTUyCTFNTLCKuY3ffbK8L/+3Mzqnd58RojiZqHVw==}
     engines: {node: '>=20'}
@@ -3246,6 +3233,10 @@ packages:
     resolution: {integrity: sha512-2fFKoQGwUKj78wdv8hIR3xGXVMqDW6hwdLts7rZXn5dcpmFu1VAYAqDYOYutcDyRR6EFhFWk51UpZJ1PiO6U/A==}
     engines: {node: '>=18.7.0'}
 
+  parse-standard-args@0.7.0:
+    resolution: {integrity: sha512-I5UrmrRg3xjvHrQDGlDM8iwV8+azmQYOK4+Bx5Kw8TRLHb1KBR8hTRWdhb2yk3qk3uHTVebQKvulvN+GN8U3qA==}
+    engines: {node: '>=18.7.0'}
+
   parse-statements@1.0.11:
     resolution: {integrity: sha512-HlsyYdMBnbPQ9Jr/VgJ1YF4scnldvJpJxCVx6KgqPL4dxppsWrJHCIIxQXMJrqGnsRkNPATbeMJ8Yxu7JMsYcA==}
 
@@ -3549,9 +3540,9 @@ packages:
   shlex@3.0.1:
     resolution: {integrity: sha512-5ZM9M0xaWThR0cJDJKfNSKKbrACHjND55F25yS8HLl1FsQcyVy5oAxcaBLLaV/vHUtWpzd+PZlzGfxYLibVLZg==}
 
-  should-semantic-release@0.4.0:
-    resolution: {integrity: sha512-N269vwLBNVfJTm4ylgRi9QMATFbZthC3vrjFGBlWQAKG+fb4h7PPphGArWQ63mykbRsYklWWknlV2IYixCjVpA==}
-    engines: {node: '>=18'}
+  should-semantic-release@0.5.1:
+    resolution: {integrity: sha512-VWZ6p3jN/+Fa5tDB6vyLSXIFdEq5DvyzoE1W5VUjnVuq/tA4767CfR0VFOs/x5n+3YGt7yJiUVK8tODskfSHBw==}
+    engines: {node: '>=22.22.2'}
     hasBin: true
 
   signal-exit@3.0.7:
@@ -5054,8 +5045,6 @@ snapshots:
       '@simple-libs/hosted-git-info': 2.0.1
       semver: 7.8.6
 
-  '@simple-libs/stream-utils@1.2.0': {}
-
   '@simple-libs/stream-utils@2.0.1': {}
 
   '@sindresorhus/base62@1.0.0': {}
@@ -5522,11 +5511,6 @@ snapshots:
       fd-package-json: 2.0.0
 
   conventional-commits-filter@6.0.1: {}
-
-  conventional-commits-parser@6.4.0:
-    dependencies:
-      '@simple-libs/stream-utils': 1.2.0
-      meow: 13.2.0
 
   conventional-commits-parser@7.1.6:
     dependencies:
@@ -6680,8 +6664,6 @@ snapshots:
 
   mdurl@2.1.0: {}
 
-  meow@13.2.0: {}
-
   meow@14.1.0: {}
 
   merge-stream@2.0.0: {}
@@ -7185,6 +7167,10 @@ snapshots:
     dependencies:
       '@standard-schema/spec': 1.1.0
 
+  parse-standard-args@0.7.0:
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+
   parse-statements@1.0.11: {}
 
   parse-url@11.2.1:
@@ -7487,10 +7473,10 @@ snapshots:
 
   shlex@3.0.1: {}
 
-  should-semantic-release@0.4.0:
+  should-semantic-release@0.5.1:
     dependencies:
-      conventional-commits-parser: 6.4.0
-      parse-standard-args: 0.6.0
+      conventional-commits-parser: 7.1.6
+      parse-standard-args: 0.7.0
       zod: 4.6.7
 
   signal-exit@3.0.7: {}
